@@ -6,11 +6,13 @@ OmniCloud ist ein fiktiver Cloud-Anbieter, der virtuelle Maschinen (VMs) vermiet
 Die Website ermöglicht es Kunden, virtuelle Maschinen mit verschiedenen Spezifikationen wie CPU, RAM und Speicherplatz zu konfigurieren und zu bestellen. Die Backend-Logik sorgt dafür, dass die VMs korrekt auf verfügbare Server verteilt und die Kosten berechnet werden.
 Features
 
-    VM-Provisionierung: Kunden können VMs bestellen, indem sie die Anzahl der Prozessoren (CPU), den Arbeitsspeicher (RAM) und den Speicherplatz (SSD) auswählen.
-    Automatische Ressourcenprüfung: Es wird sichergestellt, dass die bestellten VMs nur auf Servern bereitgestellt werden, die genügend Kapazitäten haben.
-    VM-Ausserbetriebnahme: Kunden können VMs löschen, um die Ressourcen wieder freizugeben.
-    Kostenberechnung: Der Gesamtpreis der VM wird auf Basis der gewählten Spezifikationen berechnet.
-    Datenmanagement: Kundenspezifische Daten werden in einer externen Datei gespeichert und bei zukünftigen Sitzungen wieder geladen.
+VM-Provisionierung: 
+    
+    Kunden können VMs bestellen, indem sie die Anzahl der Prozessoren (CPU), den Arbeitsspeicher (RAM) und den Speicherplatz (SSD) auswählen.
+Automatische Ressourcenprüfung: Es wird sichergestellt, dass die bestellten VMs nur auf Servern bereitgestellt werden, die genügend Kapazitäten haben.
+VM-Ausserbetriebnahme: Kunden können VMs löschen, um die Ressourcen wieder freizugeben.
+Kostenberechnung: Der Gesamtpreis der VM wird auf Basis der gewählten Spezifikationen berechnet.
+Datenmanagement: Kundenspezifische Daten werden in einer externen Datei gespeichert und bei zukünftigen Sitzungen wieder geladen.
 
 Technologien
 
